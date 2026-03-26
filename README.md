@@ -1,12 +1,15 @@
 ⩥ **Blog API**
+
 A simple Blog API built using Node.js, Express, and MongoDB.
 
 ⩥ **Features**
+
    • CRUD operations for blog posts
    • Add comments to posts
    • RESTful API structure
 
 ⩥ **Tech Stack**
+
    • Node.js
    • Express.js
    • MongoDB
@@ -14,7 +17,7 @@ A simple Blog API built using Node.js, Express, and MongoDB.
 
 ⩥ **API Endpoints**
 
-  //Posts
+  Posts
   
    • GET /api/posts → Get all posts
    
@@ -26,8 +29,9 @@ A simple Blog API built using Node.js, Express, and MongoDB.
    
    • DELETE /api/posts/:id → Delete post
    
- //Comments
+ Comments
  
    • POST /api/comments → Add comment
+   
    • GET /api/comments/:postId → Get comments for a post
 
