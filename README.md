@@ -13,6 +13,7 @@ A simple Blog API built using Node.js, Express, and MongoDB.
    • Mongoose
 
 ⩥ **API Endpoints**
+
   //Posts
    • GET /api/posts → Get all posts
    • GET /api/posts/:id → Get single post
