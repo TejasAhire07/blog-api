@@ -17,9 +17,13 @@ A simple Blog API built using Node.js, Express, and MongoDB.
   //Posts
   
    • GET /api/posts → Get all posts
+   
    • GET /api/posts/:id → Get single post
+   
    • POST /api/posts → Create post
+   
    • PUT /api/posts/:id → Update post
+   
    • DELETE /api/posts/:id → Delete post
    
  //Comments
